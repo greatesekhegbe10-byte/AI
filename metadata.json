@@ -1,0 +1,5 @@
+{
+  "name": "TraderForge AI",
+  "description": "A professional Pine Script v5 strategy generator using Google Gemini 2.5 Flash and 3 Pro. Create custom TradingView bots with advanced price action and risk management logic.",
+  "requestFramePermissions": []
+}
